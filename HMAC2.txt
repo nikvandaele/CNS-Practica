@@ -1,0 +1,1 @@
+curl -H 'Authorization: Bearer eyJhbGciOiJOb25lIiwidHlwIjoiSldUIn0.eyJ1c2VyIjoiZ3Vlc3QiLCJyb2xlIjoiYWRtaW4ifQ.Ne5rbW9NwVQGK_YEjFdQWZKN1jjD5kL5HjfvFR2Ickc' http://cns-test.idlab.uantwerpen.be:50009/admin
