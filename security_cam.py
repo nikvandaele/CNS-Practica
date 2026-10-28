@@ -19,5 +19,6 @@ for line in file.readlines():
         print(line)
         break
 #RFC 2069
+#ffplay rtsp://user:camera123456789@cns-test.idlab.uantwerpen.be:50002/video
 
 
