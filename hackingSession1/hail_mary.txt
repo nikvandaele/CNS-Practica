@@ -1,0 +1,5 @@
+EmployeeID |UniverityDepartment |QuarterlyBudget |Status   |Project |
+       1033|Finance             |            6700|Approved |    5592|
+       1040|Operations          |           42000|Pending  |    5501|
+       1044|Security            |            9001|Approved |    5502|
+       1002|IT Support          |            1000|Review   |    5555|
